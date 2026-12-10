@@ -85,7 +85,22 @@ Once you have a WDL that you like, you can run it several ways:
 
 **Fred Hutch Users**
 
-You can use **[PROOF](/datascience/proof/)** to submit WDL workflows to the cluster through a user-friendly interface:
+There are two recommended ways to run WDLs on the Fred Hutch Cluster:
+
+The first way is to log into the cluster via the command line, and then use the [sprocket](https://sprocket.bio/installation.html) [WDL executor](/datademos/wdl_execution_engines/), which will make use of [Docker/Apptainer](/compdemos/Docker/) to load the pipeline's software.
+
+YYou will need a short config file that tells sprocket how to use parts of the Fred Hutch cluster. Download the [sprocket-hpc.toml config file here](https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/.github/configs/sprocket-hpc.toml) and store it somewhere in your home folder.
+
+Then, you can use the following to run your WDL:
+
+```
+module load sprocket
+module load Apptainer
+
+sprocket run -c path_to/sprocket-hpc.toml path_to/your_wdl.wdl --inputs path_to/your_inputs.json
+```
+
+The second way is to use **[PROOF](/datascience/proof/)** to submit WDL workflows to the cluster through a user-friendly interface:
 
 1. Ensure you have access to the data you plan to analyze via the cluster
 2. Make sure you are connected to the FH network and navigate to [proof.fredhutch.org](https://proof.fredhutch.org)
@@ -93,7 +108,7 @@ You can use **[PROOF](/datascience/proof/)** to submit WDL workflows to the clus
 4. Upload a WDL and its accompanying JSON files
 5. Submit and monitor your job through the PROOF dashboard
 
-**Command Line**
+**Local Command Line**
 
 You can run WDLs locally if you have a [WDL executor](/datademos/wdl_execution_engines/) and [Docker/Apptainer](/compdemos/Docker/) installed:
 
