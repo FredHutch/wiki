@@ -119,7 +119,7 @@ You can run WDLs locally if you have a [WDL executor](/datademos/wdl_execution_e
 For example, you can run WILDS WDLs from the terminal using Sprocket like so:
 
 ```bash
-sprocket run ww-sra-star.wdl --inputs inputs.json
+sprocket run ww-sra-star.wdl @inputs.json
 ```
 
 ### Importing into Your Workflows
