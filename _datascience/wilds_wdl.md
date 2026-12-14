@@ -91,7 +91,7 @@ The first way is to log into the cluster via the command line, and then use the 
 
 You will need a short config file that tells Sprocket how to use parts of the Fred Hutch cluster. Download the [sprocket-hpc.toml config file here](https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/.github/configs/sprocket-hpc.toml) and store it somewhere in your home folder.
 
-Then, you can use the following to run your WDL:
+Then, you can use the following to run your WDL, making sure to update the filepaths to your own values:
 
 ```
 module load sprocket
