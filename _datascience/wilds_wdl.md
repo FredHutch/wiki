@@ -87,7 +87,7 @@ Once you have a WDL that you like, you can run it several ways:
 
 There are two recommended ways to run WDLs on the Fred Hutch Cluster:
 
-The first way is to log into the cluster via the command line, and then use the [sprocket](https://sprocket.bio/installation.html) [WDL executor](/datademos/wdl_execution_engines/), which will make use of [Docker/Apptainer](/compdemos/Docker/) to load the pipeline's software.
+The first way is to log into the cluster via the command line, and then use the [Sprocket](https://sprocket.bio/installation.html) [WDL executor](/datademos/wdl_execution_engines/), which will make use of [Docker/Apptainer](/compdemos/Docker/) to load the pipeline's software.
 
 YYou will need a short config file that tells sprocket how to use parts of the Fred Hutch cluster. Download the [sprocket-hpc.toml config file here](https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/.github/configs/sprocket-hpc.toml) and store it somewhere in your home folder.
 
