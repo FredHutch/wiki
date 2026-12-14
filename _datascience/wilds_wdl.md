@@ -97,7 +97,7 @@ Then, you can use the following to run your WDL, making sure to update the filep
 module load sprocket
 module load Apptainer
 
-sprocket run -c path_to/sprocket-hpc.toml path_to/your_wdl.wdl --inputs path_to/your_inputs.json
+sprocket run -c path_to/sprocket-hpc.toml path_to/your_wdl.wdl @path_to/your_inputs.json
 ```
 
 The second way is to use **[PROOF](/datascience/proof/)** to submit WDL workflows to the cluster through a user-friendly interface:
