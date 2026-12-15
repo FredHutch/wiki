@@ -15,5 +15,4 @@ The Gizmo compute cluster uses compute equipment partially funded by an NIH [S10
 
 ### Chorus Cluster Users
 
-The Chorus cluster is funded by the Hutch and the NIH,  Please reference project S10-OD0-38189 in your publications
-
+The Chorus cluster was purchased with funding from the Hutch and the NIH,  Please reference NIH project S10-OD0-38189, "HPC & GPU Resources for AI/ML Augmented Biomedical Research" in your publications
