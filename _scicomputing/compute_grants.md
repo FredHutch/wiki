@@ -9,4 +9,10 @@ Our grant description document is a frequently changing document that contains s
 
 ## Information for citing in publications
 
-Fred Hutch is using compute equipment that has been partially funded by an NIH [S10 instrumentation grant](https://orip.nih.gov/construction-and-instruments/s10-instrumentation-programs). If you use Fred Hutch computational resources in your publication, please cite: **"Fred Hutch Scientific Computing, NIH grants S10-OD-020069 and S10-OD-028685"**.
+### Gizmo Cluster Users
+
+The Gizmo compute cluster uses compute equipment partially funded by an NIH [S10 instrumentation grant](https://orip.nih.gov/construction-and-instruments/s10-instrumentation-programs).  Please cite: **"Fred Hutch Scientific Computing, NIH grants S10-OD-020069 and S10-OD-028685"** for works using this cluster.
+
+### Chorus Cluster Users
+
+The Chorus cluster was purchased with funding from the Hutch and the NIH,  Please reference NIH project S10-OD0-38189, "HPC & GPU Resources for AI/ML Augmented Biomedical Research" in your publications
