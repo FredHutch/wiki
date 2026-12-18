@@ -5,7 +5,7 @@ title: WDL Execution Engines
 
 A workflow execution engine is software that reads your [WDL](/datascience/wdl_workflows/) file and actually runs it. The engine handles the complex behind-the-scenes work of determining which tasks can run in parallel, managing where computations happen, tracking inputs and outputs, and dealing with failures. Essentially, it's the interpreter that transforms your workflow into real computational work.
 
-This guide covers the three major WDL execution engines ([Cromwell](#cromwell), [Sprocket](#sprocket), [miniWDL](#miniwdl)) and how to use them, with specific guidance for Fred Hutch researchers.
+This guide covers two major WDL execution engines: [Sprocket](#sprocket) and [Cromwell](#cromwell). Cromwell is the engine behind Fred Hutch's [PROOF](/datascience/proof/) platform. Other engines exist, such as [miniWDL](https://miniwdl.readthedocs.io/).
 
 > **New to WDL?** Start with our [WDL Workflow guide](/datascience/wdl_workflows/) to learn about the language itself before diving into execution engines.
 
