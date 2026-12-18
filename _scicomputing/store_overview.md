@@ -96,4 +96,4 @@ The Fred Hutch IRB's [information on HIPAA compliance](https://centernet.fredhut
 
   - For consulting about how to handle large amounts of externally or internally generated data email `scicomp`.
   - For additional assistance regarding data generated via the Fred Hutch Genomics Shared Resource, email `bioinformatics`.
-  - For consultation about data management and strategies, schedule a [Data House Call](https://ocdo.fredhutch.org/programs/dhc.html) with the Translational Data Accelerator. 
+  - For consultation about data management and strategies, schedule a [Data House Call](https://accelerator.fredhutch.org/dhc/) with the Translational Data Accelerator. 
