@@ -11,7 +11,7 @@ You can:
 
 - **Build workflows faster** from reusable, tested modules without reinventing common tasks
 - **Ensure reproducibility** with versioned [Docker](/compdemos/Docker/) containers and standardized components
-- **Execute workflows confidently** on multiple platforms including [PROOF](/datascience/proof/), Cromwell, miniWDL, and Sprocket
+- **Execute workflows confidently** on multiple platforms including Sprocket and [PROOF](/datascience/proof/)
 - **Learn WDL best practices** through well-documented examples and pipelines
 
 
@@ -47,7 +47,7 @@ Complete analysis workflows that combine multiple modules, ranging from simple e
 All WILDS WDLs undergo rigorous testing with real-world bioinformatics data to ensure production readiness:
 
 **Automated Testing**
-- **Cross-platform validation**: All modules are automatically tested using Cromwell, miniWDL, and Sprocket executors
+- **Cross-platform validation**: All modules are automatically tested using Sprocket, Cromwell (the engine behind PROOF) and miniWDL executors
 - **Continuous integration**: Every code change triggers [automated test runs](https://github.com/getwilds/wilds-wdl-library/actions) before merging
 - **Real data requirements**: Tests use authentic bioinformatics datasets from the [ww-testdata](https://github.com/getwilds/wilds-wdl-library/tree/main/modules/ww-testdata) module
 
@@ -83,7 +83,7 @@ git clone https://github.com/getwilds/wilds-wdl-library.git
 
 Once you have a WDL that you like, you can run it several ways:
 
-**Fred Hutch Users**
+**Fred Hutch Cluster Users**
 
 There are two recommended ways to run WDLs on the Fred Hutch Cluster:
 
@@ -110,10 +110,10 @@ The second way is to use **[PROOF](/datascience/proof/)** to submit WDL workflow
 
 **Local Command Line**
 
-You can run WDLs locally if you have a [WDL executor](/datademos/wdl_execution_engines/) and [Docker/Apptainer](/compdemos/Docker/) installed:
+You can run WDLs on your local computer if you have a [WDL executor](/datademos/wdl_execution_engines/) and [Docker/Apptainer](/compdemos/Docker/) installed:
 
-   - Basic WDL executor options: [miniWDL](https://miniwdl.readthedocs.io/en/latest/getting_started.html#install-miniwdl), [sprocket](https://sprocket.bio/installation.html)
-   - [Docker Desktop](https://www.docker.com/get-started/) for container execution
+   - [sprocket](https://sprocket.bio/installation.html)
+   - [Docker Desktop](https://www.docker.com/get-started/)
 
 
 For example, you can run WILDS WDLs from the terminal using Sprocket like so:
@@ -168,10 +168,8 @@ If there's a tool you'd like to see or a task you want written, you can file an 
 
 **Quality Assurance**
 - **Automated Testing**: all scripts automatically execute full test runs before merging to main
-- **Multi-Executor Support**: Compatible with Cromwell, miniWDL, and Sprocket
+- **Multi-Executor Support**: Compatible with Sprocket, PROOF/Cromwell, and miniWDL
 - **Real Data Validation**: Tested with realistic bioinformatics datasets
-
-Different research institutions use different [WDL execution engines](https://docs.openwdl.org/getting-started/ecosystem.html#execution-engines) (e.g., St. Jude's uses Sprocket, CZI uses miniWDL, Broad Institute uses Cromwell). While these engines follow the same WDL specification, they have subtle differences in how they handle file paths and other execution details. The WILDS WDL Library is designed and tested to work seamlessly across all three major engines, ensuring your workflows remain portable regardless of which platform you or your collaborators use. This is particularly valuable as the WDL ecosystem continues to evolve, with institutions gradually migrating from Cromwell to newer engines like Sprocket and miniWDL.
 
 **Container Management**
 - Versioned, tested Docker images from the [WILDS Docker Library](https://github.com/getwilds/wilds-docker-library)
@@ -187,7 +185,7 @@ Different research institutions use different [WDL execution engines](https://do
 
 **Can I use these workflows on my own compute infrastructure?**
 
-Yes! All workflows are designed to be portable and work with any WDL executor (Cromwell, miniWDL, Sprocket). Be sure you have one of these WDL executors (and Docker) installed.
+Yes! All workflows are designed to be portable and work with multiple WDL executors (Sprocket, Cromwell, miniWDL). Be sure you have one of these WDL executors (and Docker) installed.
 
 **Do I need to manually download Docker containers locally?**
 
@@ -201,7 +199,7 @@ We are very open to contributions from the Fred Hutch community and beyond! Our 
 
 Yes! All components undergo rigorous testing:
 
-- **Modules**: Automated unit tests run on every update using Cromwell, miniWDL, and Sprocket to ensure cross-platform compatibility. Each module is validated with authentic bioinformatics datasets.
+- **Modules**: Automated unit tests run on every update using Sprocket, Cromwell, and miniWDL to ensure cross-platform compatibility. Each module is validated with authentic bioinformatics datasets.
 - **Pipelines**: Integration and end-to-end tests verify that modules work together seamlessly. Pipelines undergo comprehensive validation with realistic datasets and are suitable for research publications.
 
 All testing is run through our [continuous integration system](https://github.com/getwilds/wilds-wdl-library/actions). Users can reproduce these tests locally using the repository [Makefile](https://github.com/getwilds/wilds-wdl-library/blob/main/.github/CONTRIBUTING.md#testing-requirements) and test data from the [ww-testdata](https://github.com/getwilds/wilds-wdl-library/tree/main/modules/ww-testdata) module.
