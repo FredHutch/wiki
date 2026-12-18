@@ -207,7 +207,6 @@ For detailed release notes, see the [WILDS WDL Library releases page on GitHub](
 
 **Learn More**
 
-- [WDL Best Practices Guide](https://getwilds.org/guide/)
 - [WILDS Docker Library](https://github.com/getwilds/wilds-docker-library)
 - [Contributing Guidelines](https://github.com/getwilds/wilds-wdl-library/blob/main/.github/CONTRIBUTING.md)
 
@@ -215,5 +214,5 @@ For detailed release notes, see the [WILDS WDL Library releases page on GitHub](
 
 - **Issues and Bug Reports**: [GitHub Issues](https://github.com/getwilds/wilds-wdl-library/issues)
 - **General Questions**: Email [wilds@fredhutch.org](mailto:wilds@fredhutch.org)
-- **Data House Calls**: Schedule a [30-minute consultation session](https://accelerator.fredhutch.org/dhc/#research-computing-and-data-management) with us
+- **Data House Calls**: Schedule a [20-minute consultation session](https://accelerator.fredhutch.org/dhc/#research-computing-and-data-management) with us
 - **Slack**: Join the [#workflow-managers channel](https://fhdata.slack.com/archives/CJFP1NYSZ) in FH-Data Slack
