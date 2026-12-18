@@ -164,23 +164,6 @@ Each module and pipeline folder includes its own README with usage details, cont
 If there's a tool you'd like to see or a task you want written, you can file an [issue](https://github.com/getwilds/wilds-wdl-library/issues), reach out to us directly ([see below](#resources)), or make a [contribution](https://github.com/getwilds/wilds-wdl-library/blob/main/.github/CONTRIBUTING.md).
 
 
-## Key Features of the WILDS WDL Library
-
-**Quality Assurance**
-- **Automated Testing**: all scripts automatically execute full test runs before merging to main
-- **Multi-Executor Support**: Compatible with Sprocket, PROOF/Cromwell, and miniWDL
-- **Real Data Validation**: Tested with realistic bioinformatics datasets
-
-**Container Management**
-- Versioned, tested Docker images from the [WILDS Docker Library](https://github.com/getwilds/wilds-docker-library)
-- Consistent container standards across all modules
-
-**Standards and Best Practices**
-- Standardized structure across all components
-- Comprehensive documentation and inline comments
-- WDL 1.0 specification compliance
-
-
 ## Frequently Asked Questions
 
 **Can I use these workflows on my own compute infrastructure?**
