@@ -9,26 +9,9 @@ This guide covers two major WDL execution engines: [Sprocket](#sprocket) and [Cr
 
 > **New to WDL?** Start with our [WDL Workflow guide](/datascience/wdl_workflows/) to learn about the language itself before diving into execution engines.
 
-## Cromwell
+#### Running Cromwell with PROOF
 
 [Cromwell](https://cromwell.readthedocs.io/) is a production-grade workflow execution engine developed by the Broad Institute. It powers platforms like [Terra](https://terra.bio/) and is the engine behind Fred Hutch's [PROOF](/datascience/proof/) platform.
-
-### Cromwell at Fred Hutch
-
-**Key features for HPC execution:**
-- **Call caching** - reuses results from previous identical tasks
-- **Server mode** - manages multiple workflows simultaneously via PROOF
-- **SLURM integration** - optimized for Fred Hutch's Gizmo cluster
-- **Production-tested** - used by major research institutions worldwide
-
-**When to use Cromwell:**
-- Running workflows on Fred Hutch's HPC cluster via PROOF
-- Large-scale production pipelines requiring call caching
-- Advanced users who need to run their own Cromwell server
-
-At Fred Hutch, Cromwell is the primary execution engine for WDL workflows on our HPC infrastructure. We provide custom configurations and tools to make it easier to use.
-
-#### Running Cromwell with PROOF
 
 [PROOF](/datascience/proof/) provides a user-friendly web interface for submitting WDL workflows to our cluster:
 
