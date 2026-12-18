@@ -100,35 +100,6 @@ All [WILDS WDL Library](/datascience/wilds_wdl/) components are tested with Spro
 - [Sprocket GitHub Repository](https://github.com/stjude-rust-labs/sprocket)
 - [Installation Guide](https://sprocket.bio/installation.html)
 
-## miniWDL
-
-[miniWDL](https://miniwdl.readthedocs.io/) is a lightweight WDL execution engine developed by the Chan Zuckerberg Initiative. It's an alternative option for local development and testing.
-
-### Why Choose miniWDL?
-
-- **Simple setup**: Install with `pip install miniwdl`
-- **Fast execution**: Minimal overhead for local workflows
-- **Local-first**: Designed for local development and testing
-
-### Getting Started with miniWDL
-
-```bash
-# Install via pip
-pip install miniwdl
-
-# Run a workflow
-miniwdl run workflow.wdl -i inputs.json
-
-# Validate WDL without running
-miniwdl check workflow.wdl
-```
-For more installation options, see the [miniWDL Installation Guide](https://miniwdl.readthedocs.io/en/latest/getting_started.html#install-miniwdl). For more details on WDL script execution options with miniWDL, see miniWDL's documentation on [running workflows](https://miniwdl.readthedocs.io/en/latest/runner_cli.html).
-
-### miniWDL Documentation
-
-- [Official miniWDL Documentation](https://miniwdl.readthedocs.io/)
-- [miniWDL GitHub Repository](https://github.com/chanzuckerberg/miniwdl)
-- [Getting Started Guide](https://miniwdl.readthedocs.io/en/latest/getting_started.html)
 
 ## Summary
 
