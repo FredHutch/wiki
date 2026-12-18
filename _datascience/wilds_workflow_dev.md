@@ -47,4 +47,4 @@ Questions? Contact the WILDS team at [wilds@fredhutch.org] or on the [#workflow-
 - [WILDS WDL Library GitHub](https://github.com/getwilds/wilds-wdl-library) - Source code
 - [WILDS WDL Library Documentation](https://getwilds.org/wilds-wdl-library/) - Documentation site
 - [WDL Workflows](/datascience/wdl_workflows/) - Introduction to the Workflow Description Language
-- [Data House Calls](https://ocdo.fredhutch.org/programs/dhc.html) - Schedule a consultation with the TDA team
+- [Data House Calls](https://accelerator.fredhutch.org/dhc/) - Schedule a consultation with the TDA team
