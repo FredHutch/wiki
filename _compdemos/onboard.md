@@ -22,7 +22,7 @@ Fred Hutch's [Translational Data Accelerator (TDA)](https://accelerator.fredhutc
 
 ## Events and Meetings
 
-Got questions on managing, using, and analysing data?  [Data House Calls](https://ocdo.fredhutch.org/programs/dhc.html) may be for you!  Schedule some time with the Data Science team to discuss your specific needs on a variety of data oriented topics from NIH data sharing plans to writing code or doing data analysis. 
+Got questions on managing, using, and analysing data?  [Data House Calls](https://accelerator.fredhutch.org/dhc/) may be for you!  Schedule time with various Accelerator staff on a variety of data related topics.  
 
 
 Drop in [SciComp Office hours](https://teams.microsoft.com/l/channel/19%3abe85aa58c3624fb79c1590342ec75c63%40thread.skype/DaSL%2520Data%2520House%2520Calls?groupId=1b968d63-dc19-460f-9e6d-cdbd539d1bc6&tenantId=0054a3ea-b394-418b-ad1a-174138231fd6) is a weekly Teams meeting where the members of Scientific Computing are available to help with your research computing needs.
