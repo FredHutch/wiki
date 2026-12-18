@@ -23,7 +23,7 @@ The Research Informatics team of Fred Hutch's [Translational Data Accelerator](h
 ## What to Expect
 
 1. **Submit a request** using our [intake form](https://forms.office.com/r/TXmB0qaTTa)
-2. **Initial meeting** - We'll schedule a [Data House Call](https://ocdo.fredhutch.org/programs/dhc.html) to discuss your project, assess fit, and scope the work
+2. **Initial meeting** - We'll schedule a [Data House Call](https://accelerator.fredhutch.org/dhc/) to discuss your project, assess fit, and scope the work
 3. **Development** - The WILDS team writes the WDL workflow
 4. **Testing & feedback** - You test the workflow with your data and provide feedback
 5. **Publication** - The workflow is added to the [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library) with appropriate attribution

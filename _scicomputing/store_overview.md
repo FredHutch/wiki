@@ -1,6 +1,5 @@
 ---
 title: Overview of Data Storage at Fred Hutch
-last_modified_at: 2023-03-24
 primary_reviewers: 
 ---
 
@@ -66,7 +65,7 @@ Storage Resource | Costs (per TB/month)\*  | Backup Location/Duration | Best Use
 --- | --- | --- | --- | ---
 Home | No Charge (100GB limit) |  On campus storage with offsite replication. 7 days of snapshots, daily backups | Only use this location for software and settings specific to a user, not for data, not shared to others. HARD LIMIT, cannot be expanded
 Fast | $$$ beyond 5TB per PI |  On campus storage with offsite replication. 7 days of snapshots, daily backups | Large instrument files and data sets that need high performance access to computing resources, Unix file permissions, but not temporary data (such as intermediate files)
-Economy Cloud | $ beyond 100TB per PI |  Offsite storage (cloud) with multi-datacenter replication, 90 day undelete with request to `helpdesk` | Best for archiving large data sets, or primary storage of large files.  Good for PHI or other data that requires encryption and auditing. *Requires Desktop Client to access, see [Object Storage page.](/scicomputing/store_objectstore/)*
+Economy Cloud | $ beyond 100TB per PI |  Offsite storage (cloud) with multi-datacenter replication, 90 day undelete with request to `itsd` | Best for archiving large data sets, or primary storage of large files.  Good for PHI or other data that requires encryption and auditing. *Requires Desktop Client to access, see [Object Storage page.](/scicomputing/store_objectstore/)*
 Working | Charge for quotas over 20TB | On campus storage, snapshots, not backed up | Working data sets with a primary copy on durable storage (e.g. a primary copy in S3) *See [Working Storage](/scicomputing/store_working)*
 Regulated | TBD | On campus storage, snapshots, not backed up | Data sets covered by regulation or agreement with a primary copy on durable storage (e.g. a primary copy in S3) *See [Regulated Storage](/scicomputing/store_regulated)*
 hpc/temp | No Charge | On campus storage, no snapshots, not backed up | Temporary files, such as those intermediate to a final result that only need to persist during a job, and secondary copies of files used in analysis but with a primary copy on more durable storage  *Appropriate use  can significantly reduce data storage costs- see the [hpc/temp](/scicomputing/store_temp/) page.*
@@ -82,7 +81,7 @@ Most Fred Hutch based researchers using large scale biomedical data sets initial
 
 Depending on the type of data used by a research group, different combinations of data storage options may be appropriate. Assessing the strengths, mode of access, and interactivity with computing resources of each of these types of data storage options alongside an assessment of the types of data a research group use and the type of interactions with those data is becoming more important for researchers. This assessment also is becoming more important to repeat over time as data storage and connectivity infrastructure changes and as the particular data types and interactions of research groups evolve.
 
-For help determining what storage options are appropriate for your data, schedule a [Data House Call](https://ocdo.fredhutch.org/programs/dhc.html) with Data Governance
+For help determining what storage options are appropriate for your data, schedule a [Data House Call](https://accelerator.fredhutch.org/dhc/) with Data Governance
 
 ### Storing protected health information (PHI) data
 

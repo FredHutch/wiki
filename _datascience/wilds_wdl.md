@@ -85,7 +85,22 @@ Once you have a WDL that you like, you can run it several ways:
 
 **Fred Hutch Users**
 
-You can use **[PROOF](/datascience/proof/)** to submit WDL workflows to the cluster through a user-friendly interface:
+There are two recommended ways to run WDLs on the Fred Hutch Cluster:
+
+The first way is to log into the cluster via the command line, and then use the [Sprocket](https://sprocket.bio/installation.html) [WDL executor](/datademos/wdl_execution_engines/), which will make use of [Docker/Apptainer](/compdemos/Docker/) to load the pipeline's software.
+
+You will need a short config file that tells Sprocket how to use parts of the Fred Hutch cluster. Download the [sprocket-hpc.toml config file here](https://raw.githubusercontent.com/getwilds/wilds-wdl-library/refs/heads/main/.github/configs/sprocket-hpc.toml) and store it somewhere in your home folder.
+
+Then, you can use the following to run your WDL, making sure to update the filepaths to your own values:
+
+```
+module load sprocket
+module load Apptainer
+
+sprocket run -c path_to/sprocket-hpc.toml path_to/your_wdl.wdl @path_to/your_inputs.json
+```
+
+The second way is to use **[PROOF](/datascience/proof/)** to submit WDL workflows to the cluster through a user-friendly interface:
 
 1. Ensure you have access to the data you plan to analyze via the cluster
 2. Make sure you are connected to the FH network and navigate to [proof.fredhutch.org](https://proof.fredhutch.org)
@@ -93,7 +108,7 @@ You can use **[PROOF](/datascience/proof/)** to submit WDL workflows to the clus
 4. Upload a WDL and its accompanying JSON files
 5. Submit and monitor your job through the PROOF dashboard
 
-**Command Line**
+**Local Command Line**
 
 You can run WDLs locally if you have a [WDL executor](/datademos/wdl_execution_engines/) and [Docker/Apptainer](/compdemos/Docker/) installed:
 
@@ -104,7 +119,7 @@ You can run WDLs locally if you have a [WDL executor](/datademos/wdl_execution_e
 For example, you can run WILDS WDLs from the terminal using Sprocket like so:
 
 ```bash
-sprocket run ww-sra-star.wdl --inputs inputs.json
+sprocket run ww-sra-star.wdl @inputs.json
 ```
 
 ### Importing into Your Workflows
@@ -193,7 +208,7 @@ All testing is run through our [continuous integration system](https://github.co
 
 **How do I get help with a specific workflow?**
 
-Contact the WILDS team at [wilds@fredhutch.org](mailto:wilds@fredhutch.org), schedule a [Data House Call](https://ocdo.fredhutch.org/programs/dhc.html#research-computing-and-data-management) with us, post on the [#workflow-managers channel](https://fhdata.slack.com/archives/CJFP1NYSZ) in FH-Data Slack, or open an issue on [GitHub](https://github.com/getwilds/wilds-wdl-library/issues).
+Contact the WILDS team at [wilds@fredhutch.org](mailto:wilds@fredhutch.org), schedule a [Data House Call](https://accelerator.fredhutch.org/dhc/#research-computing-and-data-management) with us, post on the [#workflow-managers channel](https://fhdata.slack.com/archives/CJFP1NYSZ) in FH-Data Slack, or open an issue on [GitHub](https://github.com/getwilds/wilds-wdl-library/issues).
 
 
 ## Release Notes
@@ -219,5 +234,5 @@ For detailed release notes, see the [WILDS WDL Library releases page on GitHub](
 
 - **Issues and Bug Reports**: [GitHub Issues](https://github.com/getwilds/wilds-wdl-library/issues)
 - **General Questions**: Email [wilds@fredhutch.org](mailto:wilds@fredhutch.org)
-- **Data House Calls**: Schedule a [30-minute consultation session](https://ocdo.fredhutch.org/programs/dhc.html#research-computing-and-data-management) with us
+- **Data House Calls**: Schedule a [30-minute consultation session](https://accelerator.fredhutch.org/dhc/#research-computing-and-data-management) with us
 - **Slack**: Join the [#workflow-managers channel](https://fhdata.slack.com/archives/CJFP1NYSZ) in FH-Data Slack
