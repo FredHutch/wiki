@@ -67,7 +67,7 @@ The ssh command on Windows requires OpenSSH Client which is not installed by def
 
 ##### Create ssh config file on Windows
 
-When you launch Command Prompt, you should be at your user profile folder.  If not, type `cd C:\Users\<HUTCHID>`. Next, create a folder called `.ssh` with `mkdir .ssh`. You might get a message saying the folder already exists. Use a text editor to create a file in this location if it doesn't already exist. Here is an example of a minimal ssh config file. For more information about this file see [advanced ssh config options](#advancedoptional-setup-for-making-things-easier-the-ssh-config-file). Note that on Windows you will need to specify the MAC algorithm(s). 
+Open Command Prompt. It should start in your user profile folder; if not, run cd C:\Users\<HUTCHID>. Run `mkdir .ssh` to create the `.ssh` folder (ignore the message if it already exists). If a config file isn't already inside the `.ssh` folder, create one named `config` with a text editor and save it there with no file extension. Note that Notepad usually appends .txt by default—to prevent this, set "Save as" type to "All Files". Below is an example of a minimal ssh config file. For more information about this file see [advanced ssh config options](#advancedoptional-setup-for-making-things-easier-the-ssh-config-file). Note that on Windows you will need to specify the MAC algorithm(s).
 
 ```
 Host rhino
