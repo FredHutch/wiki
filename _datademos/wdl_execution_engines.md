@@ -40,8 +40,6 @@ When you submit a workflow via PROOF, Cromwell handles several important tasks a
 
 - [Official Cromwell Documentation](https://cromwell.readthedocs.io/)
 - [Cromwell GitHub Repository](https://github.com/broadinstitute/cromwell)
-- [Terra WDL Tutorials](https://support.terra.bio/hc/en-us/sections/360007347652)
-- [Terra Support Forum](https://support.terra.bio/hc/en-us/sections/360007274612)
 
 ## Sprocket
 
