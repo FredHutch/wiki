@@ -204,7 +204,7 @@ For more information see [our page on `short` parition use](/compdemos/gizmo_sho
 
 Job preemption allows a queued job to preempt a running job under certain circumstances.  We can use job preemption to allow some jobs to run over the established limits with the caveat that these jobs can be preempted- that is killed- if other high priority work is queued.
 
-These jobs are run with no limits- every idle CPU is fair game.  However, any number of these jobs can be terminated with no notice if high priority jobs are waiting and eligible to run.  Thus it is important that you be able to recover that job without significant effort.  Workflow managers (such as cromwell, nextflow, and snakemake) are great aids for this purpose.
+These jobs are run with no limits- every idle CPU is fair game.  However, any number of these jobs can be terminated with no notice if high priority jobs are waiting and eligible to run.  Thus it is important that you be able to recover that job without significant effort.  Workflow managers (such as WDL, Nextflow, and Snakemake) are great aids for this purpose.
 
 To use this feature, add the QOS "restart" to your job, _vis_:
 
