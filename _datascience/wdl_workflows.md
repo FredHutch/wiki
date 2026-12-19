@@ -300,7 +300,6 @@ runtime {
 
 **Validation Tools:**
 - `sprocket lint` - Lint WDL files for best practices
-- `miniwdl check` - Lint and validate WDL files
 - `womtool validate` - Check WDL syntax without running
 
 ## Running WDL Workflows
