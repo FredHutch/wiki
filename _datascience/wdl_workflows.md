@@ -304,12 +304,9 @@ runtime {
 
 ## Running WDL Workflows
 
-WDL workflows require an execution engine to run. See our guide on [WDL Execution Engines](/datademos/wdl_execution_engines/) for details on:
-- **Cromwell** - Best for shared HPC systems with advanced features
-- **miniWDL** - Lightweight, easy local execution
-- **Sprocket** - Modern alternative with easy setup
+WDL workflows require an execution engine to run. See our guide on [WDL Execution Engines](/datademos/wdl_execution_engines/) for details.
 
-At Fred Hutch, you can also use [PROOF](/datascience/proof/) for a user-friendly interface to submit WDL workflows to our cluster as well as [Cirro](/datascience/cirro/) for cloud-based execution.
+At Fred Hutch, you can also use [PROOF](/datascience/proof/) for a user-friendly interface to submit WDL workflows to our cluster as well as [Cirro](/datascience/cirro/) for user-friendly cloud-based execution.
 
 ## Utilizing the WILDS WDL Library
 
