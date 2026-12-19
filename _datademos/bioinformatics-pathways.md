@@ -115,7 +115,7 @@ You can use SLURM directly to run compute jobs, which is the low level task mana
 
 ### Batch Jobs with Workflow Managers
 
-[Workflow managers such as Cromwell and Nextflow](/scicomputing/compute_parallel/#workflow-managers) are made to handle multi-step workflows. For example, you may want to process files with BWA and then apply Mutect to each file.
+[Workflow managers such as WDL and Nextflow](/scicomputing/compute_parallel/#workflow-managers) are made to handle multi-step workflows. For example, you may want to process files with BWA and then apply Mutect to each file.
 
     - Pros: reproducible and can be extended to multiple steps with the WDL file. Handles intermediate outputs, and is highly configurable.
     - Cons: a little more of a learning curve to write your own WDL files
