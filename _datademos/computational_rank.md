@@ -114,7 +114,7 @@ module purge
 
 ### Containers Option 2
 
-Use Workflow Description Language (WDL) or Nextflow to orchestrate running containers on your data. The execution engine (such as miniWDL, Cromwell, or Nextflow) will handle loading the container as different tasks are run in your WDL script.
+Use Workflow Description Language (WDL) or Nextflow to orchestrate running containers on your data. The execution engine will handle loading the container as different tasks are run in your script.
 
 There is a graphical user interface to running WDL scripts on your data on `gizmo` called [PROOF](https://pwb.fredhutch.org/).
 
