@@ -36,8 +36,8 @@ At Fred Hutch, we support two primary workflow systems:
 - [WDL Workflows Guide](/datascience/wdl_workflows/) - Language fundamentals
 - [WDL Execution Engines](/datademos/wdl_execution_engines/) - How to run WDL workflows
 - [WILDS WDL Library](/datascience/wilds_wdl/) - Ready-to-use modules and workflows
-- [GATK Workflows](https://github.com/gatk-workflows)
-- [PROOF How To](/datademos/proof_howto/) - Step-by-step guide to using PROOF
+- [GATK Workflows](https://github.com/gatk-workflows) - GATK WDL workflows published by the Broad Institute
+- [PROOF How To](/datademos/proof_how-to/) - Step-by-step guide to using PROOF
 - [PROOF Troubleshooting](/datademos/proof_troubleshooting/) - Common issues and solutions using PROOF
 
 ### Nextflow
