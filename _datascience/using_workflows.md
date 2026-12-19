@@ -95,9 +95,8 @@ Both WDL and Nextflow are excellent choices. Here's guidance on which might be b
 
 1. **Learn the basics** - Read the [WDL Workflows guide](/datascience/wdl_workflows/)
 2. **Explore examples** - Browse the [WILDS WDL Library](/datascience/wilds_wdl/)
-3. **Test locally** - Install [Sprocket](https://github.com/getwilds/sprocket) and try a vignette
-4. **Run on the cluster** - Use [PROOF](/datascience/proof/) to submit workflows
-5. **Get help** - Email [wilds@fredhutch.org](mailto:wilds@fredhutch.org) or join [#workflow-managers Slack](https://fhdata.slack.com/archives/CJFP1NYSZ)
+3. **Run on the cluster** - Use [PROOF](/datascience/proof/) to submit workflows
+4. **Get help** - Email [wilds@fredhutch.org](mailto:wilds@fredhutch.org) or join [#workflow-managers Slack](https://fhdata.slack.com/archives/CJFP1NYSZ)
 
 ### For Nextflow Users
 
