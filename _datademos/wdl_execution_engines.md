@@ -53,6 +53,6 @@ Cromwell handles several important tasks automatically:
 ## Next Steps
 
 1. **Learn WDL basics** - See [WDL Workflows guide](/datascience/wdl_workflows/)
-2. **Try local execution** - Install Sprocket or miniWDL and run a [WILDS WDL vignette](/datascience/wilds_wdl/)
+2. **Try local execution** - Install Sprocket and run a [WILDS WDL vignette](/datascience/wilds_wdl/)
 3. **Scale to HPC** - Use [PROOF](/datascience/proof/) to run on Fred Hutch infrastructure
 4. **Join the community** - Connect in [#workflow-managers Slack](https://fhdata.slack.com/archives/CJFP1NYSZ)
