@@ -163,7 +163,7 @@ The Fred Hutch workflow community is active and collaborative:
 
 - **Join [#workflow-managers](https://fhdata.slack.com/archives/CJFP1NYSZ)** - Share tips and get help
 - **Contribute workflows** - Add to [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library) or create Fred Hutch repos
-- **Attend trainings** - Watch for [Data Science Lab courses](https://hutchdatascience.org/courses/)
+- **Attend trainings** - Watch for [Data Science Lab courses](https://tda-training.fredhutch.org/courses/)
 - **Schedule consultations** - Get personalized help via [Data House Calls](https://calendly.com/data-house-calls/computing?month=2025-11)
 
 Whether you're just starting with workflows or looking to optimize existing pipelines, the Fred Hutch community is here to help you succeed!
