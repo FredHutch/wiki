@@ -9,7 +9,7 @@ This guide covers two major WDL execution engines: [Sprocket](#sprocket) and [Cr
 
 > **New to WDL?** Start with our [WDL Workflow guide](/datascience/wdl_workflows/) to learn about the language itself before diving into execution engines.
 
-#### Running Cromwell with PROOF
+## Running Cromwell with PROOF
 
 [Cromwell](https://cromwell.readthedocs.io/) is a production-grade workflow execution engine developed by the Broad Institute. It powers platforms like [Terra](https://terra.bio/) and Fred Hutch's [PROOF](/datascience/proof/).
 
