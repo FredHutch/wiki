@@ -44,6 +44,3 @@ These repositories were created by Fred Hutch researchers and staff, and contain
 - [Nextflow examples](https://github.com/FredHutch?utf8=✓&q=nf&type=&language=): this link shows all repositories containing Nextflow (`nf`) examples in the Fred Hutch GitHub organization. Each repository represents a different kind of analysis.  
 - [WILDS WDL Library](/datascience/wilds_wdl/) ([GitHub](https://github.com/getwilds/wilds-wdl-library), [Documentation](https://getwilds.org/wilds-wdl-library/)): a collection of pre-written WDL workflows you can fork and customize for your own use developed by Fred Hutch staff.
 - [WILDS Docker Library](/datascience/wilds_docker/) ([GitHub](https://github.com/getwilds/wilds-docker-library), [DockerHub](https://hub.docker.com/u/getwilds)): a collection of pre-built Docker images developed by Fred Hutch staff that you can harness for reproducibility and portability.
-- Older repositories involving workflows that are useful for reference:
-  - [Single Cell RNAseq workflows](https://github.com/FredHutch/scrnaseq-workflows): basic outline of different approaches to workflows used in scRNAseq. Includes some perspective on why some approaches may be more effective.
-  - [Reproducible Workflows](https://github.com/FredHutch/reproducible-workflows): examples of various workflows (Cromwell, WDL, AWS), with guidance for use of each.
