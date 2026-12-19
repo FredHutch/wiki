@@ -37,27 +37,6 @@ Cromwell handles several important tasks automatically:
 - **Cloud-native design**: Good AWS/Azure integration
 
 
-## Summary
-
-| Feature | Cromwell | Sprocket | miniWDL |
-|---------|----------|----------|---------|
-| **Best For** | Shared HPC systems, production pipelines | Local execution, development and testing | Alternative for local testing |
-| **Ease of Setup** | Complex (server mode recommended) | Simple (single binary) | Simple (single command install) |
-| **Key Features** | Call caching, server mode, extensive backend support | Lightweight, modern architecture, active development | Fast local execution, good error messages |
-| **Fred Hutch Support** | Full (PROOF, dedicated configs) | Community support | Community support |
-| **Learning Curve** | Steeper | Gentle | Gentle |
-| **When to Use** | Running on Gizmo, AWS Batch; production workflows | Local testing and development; actively maintained | Local testing when Sprocket isn't available |
-
-**For Fred Hutch researchers running on Gizmo or AWS Batch:**
-- Use **PROOF** (Cromwell backend) for workflow submission with all features managed for you
-- Use **Sprocket or miniWDL** locally to test before scaling up
-
-**For local workflow development and testing:**
-- Use **Sprocket** for easy installation, clear error messages, and actively maintained modern execution
-- Use **miniWDL** as an alternative if Sprocket doesn't meet your needs
-
-**All WDLs in the [WILDS WDL Library](/datascience/wilds_wdl/) have been tested on Cromwell, miniWDL, and Sprocket.** We recommend starting with these workflows to get up to speed with WDL execution via any of these engines.
-
 ## Getting Help
 
 ### Fred Hutch Support
