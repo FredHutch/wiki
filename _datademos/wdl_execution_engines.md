@@ -27,43 +27,14 @@ Cromwell handles several important tasks automatically:
 
 ## Sprocket
 
-[Sprocket](https://sprocket.bio/) is a modern WDL execution engine developed at St. Jude Children's Research Hospital. It's designed for ease of use with a focus on local execution and cloud platforms, with active ongoing development.
+[Sprocket](https://sprocket.bio/) is a modern WDL execution engine developed at St. Jude Children's Research Hospital. Sprocket is run on the command-line. Learn how to use it at Fred Hutch under the "Getting Started" section of our [WILDS WDL Library](/datascience/wilds_wdl/) page.
 
-### Why Choose Sprocket?
+#### Why Choose Sprocket?
 
 - **Simple installation**: Single binary download, no dependencies
 - **Clear error messages**: Helpful, actionable feedback when things go wrong
 - **Active development**: Regularly updated with new features and improvements from St. Jude
 - **Cloud-native design**: Good AWS/Azure integration
-
-### Getting Started with Sprocket
-
-Sprocket is distributed as a single binary with no dependencies. For installation instructions, see the [Sprocket Installation Guide](https://sprocket.bio/installation.html).
-
-```bash
-# Run a workflow
-sprocket workflow.wdl inputs.json --entrypoint workflow_name
-
-# Lint a WDL file
-sprocket lint workflow.wdl
-```
-
-For more details on Sprocket commands and options, see the [Sprocket Guided Tour](https://sprocket.bio/guided-tour.html) in their documentation.
-
-### Sprocket at Fred Hutch
-
-While PROOF uses Cromwell in the Fred Hutch HPC environment, Sprocket is our recommended tool for _local_ workflow development:
-- **Test workflows locally** before submitting to PROOF
-- **Develop new tasks** with quick iteration cycles
-- **Learn WDL** with clear error messages and fast feedback
-
-All [WILDS WDL Library](/datascience/wilds_wdl/) components are tested with Sprocket and work identically on PROOF/Cromwell.
-
-### Sprocket Documentation
-
-- [Sprocket Official Site](https://sprocket.bio/)
-- [Sprocket GitHub Repository](https://github.com/stjude-rust-labs/sprocket)
-- [Installation Guide](https://sprocket.bio/installation.html)
 
 
 ## Summary
