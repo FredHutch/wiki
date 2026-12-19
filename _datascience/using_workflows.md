@@ -114,20 +114,6 @@ Both WDL and Nextflow are excellent choices. Here's guidance on which might be b
 - **Data House Calls** - [Schedule a consultation](https://accelerator.fredhutch.org/dhc/#research-computing-and-data-management) with the WILDS team
 - **Email support** - [wilds@fredhutch.org](mailto:wilds@fredhutch.org) for WDL questions
 
-### Workflow Libraries
-
-- **[WILDS WDL Library](/datascience/wilds_wdl/)** - Tested WDL modules and workflows for bioinformatics
-- **[Nextflow Catalog](/datascience/nextflow_catalog)** - Fred Hutch curated Nextflow workflows
-- **[Fred Hutch Nextflow repos](https://github.com/FredHutch?utf8=%E2%9C%93&q=nf+OR+nextflow&type=&language=)** - Community workflows
-
-### Execution Platforms
-
-- **[PROOF](/datascience/proof/)** - User-friendly interface for WDL workflows on Fred Hutch cluster
-- **[Gizmo](/scicomputing/compute_platforms/)** - Fred Hutch SLURM cluster for direct Nextflow execution
-- **Local execution** - Sprocket, miniWDL, or Nextflow on your workstation
-- **[Cirro](/datascience/cirro/)** - Managed cloud environment for storing large datasets and running workflows
-- **Cloud platforms** - [AWS](https://aws.amazon.com/blogs/industries/running-wdl-workflows-at-scale-with-amazon-genomics-cli-and-miniwdl/), [Terra](https://terra.bio/), [GCP](https://github.com/broadinstitute/wdl-runner) (via WDL or Nextflow)
-
 ## Training and Learning Resources
 
 ### WDL
