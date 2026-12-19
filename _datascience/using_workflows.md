@@ -66,8 +66,7 @@ Both WDL and Nextflow are excellent choices. Here's guidance on which might be b
 | **Learning curve** | Gentle - simple, declarative syntax | Moderate - Groovy/Java-like syntax |
 | **Fred Hutch integration** | Excellent via [PROOF](/datascience/proof/) and [Cirro](/datascience/cirro/) | Excellent via direct execution and [Cirro](/datascience/cirro/) |
 | **Community resources** | Growing (WILDS, Broad, Terra) | Extensive (nf-core, global community) |
-| **Execution options** | Multiple engines (Sprocket, miniWDL, Cromwell) | Nextflow runtime |
-| **Local testing** | Easy with Sprocket/miniWDL | Easy with Nextflow |
+| **Execution options** | Multiple engines | Nextflow runtime |
 | **Pre-built workflows** | [WILDS WDL Library](/datascience/wilds_wdl/), [GATK workflows](https://github.com/gatk-workflows), [BioWDL](https://biowdl.github.io/) | [nf-core](https://nf-co.re/) (500+ workflows) |
 | **Best for** | All skill levels | Intermediate+ users |
 
