@@ -11,35 +11,19 @@ This guide covers two major WDL execution engines: [Sprocket](#sprocket) and [Cr
 
 ## Running Cromwell with PROOF
 
-[Cromwell](https://cromwell.readthedocs.io/) is a production-grade workflow execution engine developed by the Broad Institute. It powers platforms like [Terra](https://terra.bio/) and Fred Hutch's [PROOF](/datascience/proof/).
-
-[PROOF](/datascience/proof/) is a user-friendly web interface for submitting WDL workflows to our cluster:
-
-1. Connect to the Fred Hutch network
-2. Navigate to [https://pwb.fredhutch.org](https://pwb.fredhutch.org)
-3. Log in with your Hutch credentials
-4. Start a PROOF server with a click of a button
-5. Upload your WDL file and inputs JSON
-6. Submit and monitor your workflow through the dashboard
-
-PROOF handles all Cromwell server setup, configuration, and job scheduling automatically - the "server" is just a background process that coordinates your workflow execution.
+[Cromwell](https://cromwell.readthedocs.io/) is a production-grade workflow execution engine developed by the Broad Institute. It powers platforms like [Terra](https://terra.bio/) and Fred Hutch's [PROOF](/datascience/proof/). PROOF handles all Cromwell server setup, configuration, and job scheduling automatically - the "server" is just a background process that coordinates your workflow execution.
 
 It is possible to set up and run your own Cromwell server on Fred Hutch's Gizmo cluster, however this requires more advanced configuration and maintenance.
 
 #### What Cromwell Does Behind the Scenes
 
-When you submit a workflow via PROOF, Cromwell handles several important tasks automatically:
+Cromwell handles several important tasks automatically:
 
 **Call caching** - Cromwell remembers previously completed tasks and skips re-running them if inputs haven't changed. Enable this in PROOF using `write_to_cache` and `read_from_cache` in your options JSON. This saves time when restarting workflows or testing parameter changes.
 
 **Automatic retries** - Failed tasks can be automatically retried by adding `maxRetries` to your WDL runtime section. Combined with call caching, you can restart workflows without losing progress on completed tasks.
 
 **Scratch space management** - PROOF automatically uses `/fh/scratch` for intermediate files, keeping final outputs in your specified location via `final_workflow_outputs_dir`. This is essential for genomics workflows that generate large temporary files.
-
-### Cromwell Documentation
-
-- [Official Cromwell Documentation](https://cromwell.readthedocs.io/)
-- [Cromwell GitHub Repository](https://github.com/broadinstitute/cromwell)
 
 ## Sprocket
 
