@@ -36,13 +36,11 @@ That said, you have options when you need to run software on `rhino`/ `gizmo`. L
 
 ## What is a Software Environment?
 
-What is a [software environment](https://the-turing-way.netlify.app/reproducible-research/renv#what-is-a-computational-environment)? A software environment includes the software that you’re running (such as `cromwell`) and its dependencies that are needed to run (such as certain versions of Java). You’ve already used a software environment on your own machine. It’s a really big one, with lots of dependencies.
+A [software environment](https://the-turing-way.netlify.app/reproducible-research/renv#what-is-a-computational-environment) is the software you're running plus everything it needs to run: the language, its libraries, and their exact versions. You already use one on your own machine. It's a big one, shared by everything you've installed.
 
-For example, on my laptop I installed a Java Software Development Kit (SDK) so I could run Cromwell, and that is one part of the big software environment, including python and R. 
+For example, on my laptop I have two environments with different versions of numpy. One project uses a recent numpy along with pandas. Another uses a bioinformatics tool that was built for an older numpy and breaks on newer versions.
 
-The problem comes when another software package needs a different version of the Java SDK. We’d have switch a lot of things around to make it possible to run it. 
-
-This is where the idea of *isolated* software environments can be useful. We can bundle our two different applications with the different Java SDKs. That way, our two different software packages can run without dependency conflicts.
+This is where isolated software environments help. Each project gets its own bundle of packages, including its own numpy version, so the two sets of software run side by side without dependency conflicts.
 
 ## Recommended Order of Execution
 
