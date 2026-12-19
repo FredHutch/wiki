@@ -11,9 +11,9 @@ This guide covers two major WDL execution engines: [Sprocket](#sprocket) and [Cr
 
 #### Running Cromwell with PROOF
 
-[Cromwell](https://cromwell.readthedocs.io/) is a production-grade workflow execution engine developed by the Broad Institute. It powers platforms like [Terra](https://terra.bio/) and is the engine behind Fred Hutch's [PROOF](/datascience/proof/) platform.
+[Cromwell](https://cromwell.readthedocs.io/) is a production-grade workflow execution engine developed by the Broad Institute. It powers platforms like [Terra](https://terra.bio/) and Fred Hutch's [PROOF](/datascience/proof/).
 
-[PROOF](/datascience/proof/) provides a user-friendly web interface for submitting WDL workflows to our cluster:
+[PROOF](/datascience/proof/) is a user-friendly web interface for submitting WDL workflows to our cluster:
 
 1. Connect to the Fred Hutch network
 2. Navigate to [https://pwb.fredhutch.org](https://pwb.fredhutch.org)
@@ -24,7 +24,7 @@ This guide covers two major WDL execution engines: [Sprocket](#sprocket) and [Cr
 
 PROOF handles all Cromwell server setup, configuration, and job scheduling automatically - the "server" is just a background process that coordinates your workflow execution.
 
-It is possible to set up and run your own Cromwell server on Fred Hutch's Gizmo cluster, however this requires more advanced configuration and maintenance. We recommend using PROOF for most users, but for more details on manually running your own Cromwell server, see the [diy-cromwell-server](https://github.com/FredHutch/diy-cromwell-server) for instructions and corresponding configuration files.
+It is possible to set up and run your own Cromwell server on Fred Hutch's Gizmo cluster, however this requires more advanced configuration and maintenance.
 
 #### What Cromwell Does Behind the Scenes
 
