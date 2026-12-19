@@ -297,11 +297,6 @@ runtime {
 - [WDL Syntax Highlighter](https://marketplace.visualstudio.com/items?itemName=broadinstitute.wdl) - Syntax highlighting and error detection
 - [Sprocket Extension](https://marketplace.visualstudio.com/items?itemName=stjude-rust-labs.sprocket-vscode) - Integrated WDL execution and debugging with Sprocket
 
-
-**Validation Tools:**
-- `sprocket lint` - Lint WDL files for best practices
-- `womtool validate` - Check WDL syntax without running
-
 ## Running WDL Workflows
 
 WDL workflows require an execution engine to run. See our guide on [WDL Execution Engines](/datademos/wdl_execution_engines/) for details.
