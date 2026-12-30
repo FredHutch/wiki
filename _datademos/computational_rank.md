@@ -36,13 +36,11 @@ That said, you have options when you need to run software on `rhino`/ `gizmo`. L
 
 ## What is a Software Environment?
 
-What is a [software environment](https://the-turing-way.netlify.app/reproducible-research/renv#what-is-a-computational-environment)? A software environment includes the software that you’re running (such as `cromwell`) and its dependencies that are needed to run (such as certain versions of Java). You’ve already used a software environment on your own machine. It’s a really big one, with lots of dependencies.
+A [software environment](https://the-turing-way.netlify.app/reproducible-research/renv#what-is-a-computational-environment) is the software you're running plus everything it needs to run: the language, its libraries, and their exact versions. You already use one on your own machine. It's a big one, shared by everything you've installed.
 
-For example, on my laptop I installed a Java Software Development Kit (SDK) so I could run Cromwell, and that is one part of the big software environment, including python and R. 
+For example, on my laptop I have two environments with different versions of numpy. One project uses a recent numpy along with pandas. Another uses a bioinformatics tool that was built for an older numpy and breaks on newer versions.
 
-The problem comes when another software package needs a different version of the Java SDK. We’d have switch a lot of things around to make it possible to run it. 
-
-This is where the idea of *isolated* software environments can be useful. We can bundle our two different applications with the different Java SDKs. That way, our two different software packages can run without dependency conflicts.
+This is where isolated software environments help. Each project gets its own bundle of packages, including its own numpy version, so the two sets of software run side by side without dependency conflicts.
 
 ## Recommended Order of Execution
 
@@ -59,7 +57,7 @@ The next section talks about basic best practices when running software using ea
 
 ## General Advice
 
-- Before reinventing the wheel, check out the [WILDS Docker Repository](https://getwilds.org/projects.html#docker-recipes) to see if there’s a similar workflow to what you need. You may just need to [fork an existing workflow](https://getwilds.org/projects.html#wdls) (make your own version) to get started.
+- Before reinventing the wheel, check out the [WILDS Docker Library](https://github.com/getwilds/wilds-docker-library) to see if there’s a similar workflow to what you need. You may just need to [fork an existing workflow](https://github.com/getwilds/wilds-wdl-library) (make your own version) to get started.
 - Avoid mixing and matching your software environments and loading them all at once to avoid dependency conflicts. In practice, this means sticking to either environment modules or Docker containers if possible.
 - Pick a version number for your software. This practice will keep your workflow reproducible if the latest version of the software changes. For easymodules, you can see the versions using `module avail <module-name>`, such as `module avail samtools`.
 - For Docker containers, pick a tagged container from the container image library. For example:  [`biocontainers/samtools:v1.9-4-deb_cv1`](https://hub.docker.com/layers/biocontainers/samtools/v1.9-4-deb_cv1/images/sha256-da61624fda230e94867c9429ca1112e1e77c24e500b52dfc84eaf2f5820b4a2a?context=explore)
@@ -116,9 +114,9 @@ module purge
 
 ### Containers Option 2
 
-Use Workflow Description Language (WDL) or Nextflow to orchestrate running containers on your data. The execution engine (such as miniWDL, Cromwell, or Nextflow) will handle loading the container as different tasks are run in your WDL script.
+Use Workflow Description Language (WDL) or Nextflow to orchestrate running containers on your data. The execution engine will handle loading the container as different tasks are run in your script.
 
-There is a graphical user interface to running WDL scripts on your data on `gizmo` called [PROOF](https://proof.fredhutch.org/).
+There is a graphical user interface to running WDL scripts on your data on `gizmo` called [PROOF](https://pwb.fredhutch.org/).
 
 If you want to learn how to write your own WDL files, then we have the [Developing WDL Workflows guide](https://hutchdatascience.org/Developing_WDL_Workflows/) available.
 
@@ -213,7 +211,7 @@ This also has the advantage of being the first step in transforming your script 
 
 ## How do I transform a snakemake script to WDL?
 
-This assumes that nothing similar exists in [WILDS WDL Workflows](https://getwilds.org/projects.html#wdls). If something does, then fork that workflow and start from there.
+This assumes that nothing similar exists in the [WILDS WDL Library](https://github.com/getwilds/wilds-wdl-library). If something does, then fork that workflow and start from there.
 
 1. Start with the Bash code: separate each step into its own task. See above example.
 2. For each task, identify the inputs needed for that task and their formats. This might be an output from a previous task.

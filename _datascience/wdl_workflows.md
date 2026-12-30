@@ -169,7 +169,7 @@ runtime {
 }
 ```
 
-The [WILDS Docker Library](https://github.com/getwilds/wilds-docker-library) provides pre-built, tested containers for common bioinformatics tools. For more detail, see the ["Use Docker in WDL workflows"](/compdemos/Docker/#using-docker-with-workflow-systems) section of our [Docker page](/compdemos/Docker/).
+The [WILDS Docker Library](https://github.com/getwilds/wilds-docker-library) provides pre-built, tested containers for common bioinformatics tools. For more detail, see the ["Use Docker in WDL workflows"](/compdemos/Docker/#using-docker-with-workflows) section of our [Docker page](/compdemos/Docker/).
 
 ### Apptainer (formerly Singularity)
 
@@ -297,20 +297,11 @@ runtime {
 - [WDL Syntax Highlighter](https://marketplace.visualstudio.com/items?itemName=broadinstitute.wdl) - Syntax highlighting and error detection
 - [Sprocket Extension](https://marketplace.visualstudio.com/items?itemName=stjude-rust-labs.sprocket-vscode) - Integrated WDL execution and debugging with Sprocket
 
-
-**Validation Tools:**
-- `sprocket lint` - Lint WDL files for best practices
-- `miniwdl check` - Lint and validate WDL files
-- `womtool validate` - Check WDL syntax without running
-
 ## Running WDL Workflows
 
-WDL workflows require an execution engine to run. See our guide on [WDL Execution Engines](/datademos/wdl_execution_engines/) for details on:
-- **Cromwell** - Best for shared HPC systems with advanced features
-- **miniWDL** - Lightweight, easy local execution
-- **Sprocket** - Modern alternative with easy setup
+WDL workflows require an execution engine to run. See our guide on [WDL Execution Engines](/datademos/wdl_execution_engines/) for details.
 
-At Fred Hutch, you can also use [PROOF](/datascience/proof/) for a user-friendly interface to submit WDL workflows to our cluster as well as [Cirro](/datascience/cirro/) for cloud-based execution.
+At Fred Hutch, you can also use [PROOF](/datascience/proof/) for a user-friendly interface to submit WDL workflows to our cluster as well as [Cirro](/datascience/cirro/) for user-friendly cloud-based execution.
 
 ## Utilizing the WILDS WDL Library
 

@@ -10,7 +10,7 @@ Thus we recommend that when setting up your jobs and workflows you specify the f
 
 There are a couple ways to manage Module versions in your environment- the best way depends on how you work.
 
-The most reproducible and robust workflows specify the module in a file (e.g. a Slurm submit script, NextFlow workflow, or Cromwell WDL file) where the versions can be tracked in the source code control for those files.  Just ensure to specify the full module name _with version_ in that file.
+The most reproducible and robust workflows specify the module in a file (e.g. a Slurm submit script, NextFlow or WDL workflow) where the versions can be tracked in the source code control for those files.  Just ensure to specify the full module name _with version_ in that file.
 
 If your workflow is more interactive, there are still ways you can reproducibly load modules for your various tasks.
 
