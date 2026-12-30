@@ -73,7 +73,7 @@ The next section talks about basic best practices when running software using ea
 
 ### In your script
 
-1. [The first line should be to load the module script](https://sciwiki.fredhutch.org/scicomputing/compute_environments/#best-practice-1): `source /etc/profile.d/modules.sh`
+1. [The first line should be to load the module script](https://sciwiki.fredhutch.org/scicomputing/compute_environments/#best-practice-1): `. /etc/profile.d/modules.sh`
 2. `module load` when about to use software in your script (use specific version numbers). For example: `module load SAMtools/0.1.20-foss-2018b` 
 3. As a dry run on the command line, `module load` and check to see that you can see the executable using `which`. For example: `which samtools` should return the path where this binary is installed (`/app/software/SAMtools/0.1.20-foss-2018b/bin/samtools`).
 4. Do you work in the script. For example: `samtools view -c myfile_bam > counts.txt`
