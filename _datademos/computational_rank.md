@@ -73,7 +73,7 @@ The next section talks about basic best practices when running software using ea
 
 ### In your script
 
-1. [The first line should be to load the module script](https://sciwiki.fredhutch.org/scicomputing/compute_environments/#best-practice-1): `source /app/lmod/lmod/init/profile`
+1. [The first line should be to load the module script](https://sciwiki.fredhutch.org/scicomputing/compute_environments/#best-practice-1): `. /etc/profile.d/modules.sh`
 2. `module load` when about to use software in your script (use specific version numbers). For example: `module load SAMtools/0.1.20-foss-2018b` 
 3. As a dry run on the command line, `module load` and check to see that you can see the executable using `which`. For example: `which samtools` should return the path where this binary is installed (`/app/software/SAMtools/0.1.20-foss-2018b/bin/samtools`).
 4. Do you work in the script. For example: `samtools view -c myfile_bam > counts.txt`
@@ -90,7 +90,7 @@ module purge
 
 ## 2. Best Practices When using Containers
 
-One of the best introduction to containers is [at the Turing Way.](https://book.the-turing-way.org/reproducible-research/renv/renv-containers) There are three options to run containers: Option 1 can be directly applied in your script, wherea Option 2 requires knowledge of `WDL`. Option 3 is to use Nextflow to launch your analysis.
+One of the best introduction to containers is [at the Turing Way.](https://book.the-turing-way.org/reproducible-research/renv/renv-containers) There are three options to run containers: Option 1 can be directly applied in your script, whereas Option 2 requires knowledge of `WDL`. Option 3 is to use Nextflow to launch your analysis.
 
 ### Containers Option 1
 

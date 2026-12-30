@@ -133,7 +133,7 @@ module use /app/easybuild/modules/all
 Replace this with:
 
 ```
-source /app/lmod/lmod/init/profile
+. /etc/profile.d/modules.sh
 ```
 
 We have made changes that may allow you to eliminate those lines from your scripts entirely- the specifics of how your job is launched ultimately will determine if those lines are necessary.  Contact Scientific Computing if you need assistance assessing this.
