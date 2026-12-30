@@ -39,7 +39,7 @@ When you have the data in place, start a session on a `rhino` using `ssh` or [_N
 #SBATCH --timelimit=3-0
 #
 # These two lines need to be in your script to set up the Matlab environment
-. /app/lmod/lmod/init/profile
+. /etc/profile.d/modules.sh
 module load MATLAB/R2022B
 
 matlab -nodisplay -nosplash -nodesktop -r  "run('myAnalysisJob.m $1 $2'); exit;"

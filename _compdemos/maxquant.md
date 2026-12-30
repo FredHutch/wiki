@@ -191,7 +191,7 @@ Create a script with the following contents using your favorite text editor and 
 #SBATCH -t 3-0
 
 
-source /app/lmod/lmod/init/bash
+source /etc/profile.d/modules.sh
 module use /app/easybuild/modules/all
 
 ulimit -n 655360

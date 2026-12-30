@@ -62,7 +62,7 @@ Interactive shell session have the required `module` commands activated, but scr
 
 ```
 #!/bin/bash
-source /app/lmod/lmod/init/profile
+source /etc/profile.d/modules.sh
 ```
 
 This snippet can be used as a template for bash shell scripts.
